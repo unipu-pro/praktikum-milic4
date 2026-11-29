@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/unipu-pro/praktikum-milic4/compare/v0.2.0...v0.3.0) (2026-11-29)
+
+
+### Bug Fixes
+
+* use milic4 in image name in ci.yml ([24992dd](https://github.com/unipu-pro/praktikum-milic4/commit/24992dd4d6ef5eefb8aaf830e3ad3189629f5a13))
+* use milic4 in image name in ci.yml ([0810c6e](https://github.com/unipu-pro/praktikum-milic4/commit/0810c6ec483b9f34d103bceeef224652a92fb532))
+
+
+### Continuous Integration
+
+* add release workflow ([6b9ed10](https://github.com/unipu-pro/praktikum-milic4/commit/6b9ed1080dcc871dfe50db99096064c5b2eb6e2d))
+
 ## [0.2.0](https://github.com/unipu-pro/praktikum-milic4/compare/v0.1.0...v0.2.0) (2026-11-09)
 
 
