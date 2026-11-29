@@ -9,7 +9,7 @@ permissions:
   pull-requests: write
 
 jobs:
-  release-please:
+  dump-github-context:
     runs-on: ubuntu-latest
     steps:
       - name: Dump GitHub context
@@ -17,8 +17,10 @@ jobs:
           GITHUB_CONTEXT: ${{ toJson(github) }}
         run: echo "$GITHUB_CONTEXT"
 
+  release-please:
+    runs-on: ubuntu-latest
+    steps:
       - name: Release Please
         uses: googleapis/release-please-action@v4
         with:
-          config-file: release-please-config.json
-          manifest-file: .release-please-manifest.json
+          release-type: simple
